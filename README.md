@@ -38,6 +38,7 @@
 | **AI-generated text detection**<br>1st place, AI for Good Hackathon | Detect AI-generated segments in Armenian texts | NLP classification at segment level | Python, NLP |
 | **Drug activity prediction**<br>3rd place, BioML24 Hackathon | Predict drug activity from molecular structure | SMILES preprocessing, regression, feature selection, clustering | Python, scikit-learn |
 | **Deep-sleep slow oscillations (Dreem)**<br>ENS Challenge Data, ongoing | Predict whether a brain slow oscillation will be followed by another one, to time sound stimulation | Machine learning and deep learning on 10-second EEG windows (125 Hz) and sleep features | Python, PyTorch |
+| **Epidemic modeling with data assimilation**<br>CIMPA Summer School, 2024 | How does a lock-down change the spread of an epidemic? | SIR model extended with a lock-down reduction factor; Gauss-Newton estimation of the transmission rate and the reduction factor from noisy observations ([slides](https://indico.math.cnrs.fr/event/11585/attachments/5062/8216/Summer%20School%20Data%20Assimilation_Azganush_David,.pdf)) | Python, SciPy |
 | **AI in medical diagnosis** | How is AI changing the diagnosis of major diseases? | Web scraping, relational database design, Tableau dashboard (343 articles, 3,844 authors) | Python, SQL, Tableau |
 | **Generative AI for product formulations** | Create new, realistic products from chemical materials data | Generative model whose outputs follow the domain's rules and constraints | Python, ML |
 | **Mesh2CAD**<br>Cognitive Design Systems | Turn industrial 3D meshes into editable CAD models | Mesh segmentation, primitive detection, region growing | Python, 3D geometry |
@@ -51,7 +52,8 @@
 timeline
     2021 : Start of double-degree BSc, UFAR and University of Toulouse
     2022 : Educational Data Analyst intern, FAST
-    2024 : Data Analyst, Ministry of Finance of Armenia
+    2024 : CIMPA Summer School on Data Assimilation
+         : Data Analyst, Ministry of Finance of Armenia
          : BioML24 Hackathon, 3rd place
     2025 : Computer Vision and ML Engineer, Cognitive Design Systems
          : AI for Good Hackathon, 1st place
@@ -64,7 +66,7 @@ timeline
 ### Tech stack
 
 - **Languages:** Python, SQL, MATLAB, Java, C, C#, Bash
-- **Machine learning & AI:** PyTorch, TensorFlow, scikit-learn, classification, regression, clustering, time series, NLP, LLMs
+- **Machine learning & AI:** PyTorch, TensorFlow, scikit-learn, SciPy, classification, regression, clustering, time series, NLP, LLMs
 - **Computer vision:** OpenCV, YOLO, image processing, 3D mesh segmentation
 - **Data & BI:** PostgreSQL, MySQL, Tableau, Power BI
 - **Tools:** Git, Docker, Jira
