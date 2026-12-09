@@ -19,9 +19,17 @@
 ### About me
 
 - Machine Learning Engineer (work-study) at **CEA**, the French Alternative Energies and Atomic Energy Commission
-- MSc in Data Science & Engineering at the **University of Toulouse**
+- MSc student in Data Science & Engineering at the **University of Toulouse**
 - 2.5 years of experience across industry, research and the public sector
 - Working languages: English, French, Armenian
+
+### Education
+
+| Degree | Institution | Years |
+|---|---|---|
+| **MSc in Data Science and Engineering** | University of Toulouse, France | 2026 – 2027 |
+| **BSc (Hons) in Data Science and Engineering** | University of Toulouse, France | 2025 – 2026 |
+| **BSc in Computer Science and Applied Mathematics**<br>Double degree | French University in Armenia (UFAR), Yerevan<br>and University of Toulouse, France | 2021 – 2025 |
 
 ### Selected projects
 
@@ -41,13 +49,13 @@
 
 ```mermaid
 timeline
-    2021 : BSc Computer Science and Applied Mathematics, UFAR and University of Toulouse
+    2021 : Start of double-degree BSc, UFAR and University of Toulouse
     2022 : Educational Data Analyst intern, FAST
-    2023 : Best IT Bachelor award, Armenia
     2024 : Data Analyst, Ministry of Finance of Armenia
          : BioML24 Hackathon, 3rd place
     2025 : Computer Vision and ML Engineer, Cognitive Design Systems
          : AI for Good Hackathon, 1st place
+         : BSc (Hons) Data Science and Engineering, University of Toulouse
          : AI Engineer, Mesh2CAD project
     2026 : ML Engineer, CEA
          : MSc Data Science and Engineering, University of Toulouse
